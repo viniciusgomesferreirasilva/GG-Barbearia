@@ -1,0 +1,6 @@
+{
+  "name": "GG Barbearia - Santana de Parnaíba",
+  "description": "Página oficial da GG Barbearia em Santana de Parnaíba - SP. Cortes de cabelo masculinos modernos, barboterapia tradicional e agendamento rápido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

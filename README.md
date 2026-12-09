@@ -1,30 +1,30 @@
 # GG Barbearia
 
-Projeto de interface web para uma barbearia, feito com React e Vite. Confira a aplicação e as telas antes de completar a descrição com funcionalidades específicas.
+A barbershop interface project built with React and Vite. Review the application and screens before adding claims about specific features.
 
-## Tecnologias
+## Technologies
 
-React, TypeScript, Vite e Tailwind CSS.
+React, TypeScript, Vite, and Tailwind CSS.
 
-## Como executar
+## Run locally
 
-Requer Node.js e npm.
+Requires Node.js and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-O script de desenvolvimento inicia o Vite na porta 3000. Para gerar a versão de produção, use `npm run build`; para conferi-la localmente, use `npm run preview`.
+The development script starts Vite on port 3000. Build with `npm run build`; preview the build with `npm run preview`.
 
-## Capturas de tela
+## Screenshots
 
-Adicione imagens próprias da aplicação em `docs/screenshots/` quando estiverem disponíveis.
+Add your own current screenshots under `docs/screenshots/` when available.
 
-## O que aprendi e minha participação
+## What I learned and my contribution
 
-Preencha após revisar o código: descreva uma tela ou função que você entendeu, uma mudança que realizou e como conferiu o resultado.
+After reviewing the code, describe one screen or function you understand, one change you made, and how you checked the result.
 
-## Uso de ferramentas de IA
+## AI assistance
 
-Registre apenas a assistência que realmente recebeu e as partes que você revisou.
+Record only the assistance you actually received and the parts you reviewed.

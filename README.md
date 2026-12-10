@@ -1,30 +1,53 @@
-# GG Barbearia
+# GG Barbearia — protótipo de interface
 
-A barbershop interface project built with React and Vite. Review the application and screens before adding claims about specific features.
+Projeto de interface web para uma barbearia, construído com React, TypeScript, Vite e Tailwind CSS. O repositório contém uma página com seções de apresentação, serviços, visagismo, galeria, localização, depoimentos e um fluxo de agendamento em modal.
 
-## Technologies
+## Funcionalidades identificadas no código
 
-React, TypeScript, Vite, and Tailwind CSS.
+- Navegação principal e seção de apresentação.
+- Lista de serviços com seleção de serviço para o agendamento.
+- Seção de visagismo e galeria.
+- Informações de localização.
+- Modal de agendamento e chamada fixa para dispositivos móveis.
+- Dados de apresentação centralizados em `src/data/barberData.ts`.
 
-## Run locally
+## Executar localmente
 
-Requires Node.js and npm.
+Requisitos: Node.js e npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-The development script starts Vite on port 3000. Build with `npm run build`; preview the build with `npm run preview`.
+O Vite inicia o ambiente de desenvolvimento na porta 3000. Para gerar os arquivos estáticos:
 
-## Screenshots
+```bash
+npm run build
+npm run preview
+```
 
-Add your own current screenshots under `docs/screenshots/` when available.
+O script `lint` está definido como `tsc --noEmit`; a validação depende da configuração TypeScript do projeto.
 
-## What I learned and my contribution
+## Tecnologias
 
-After reviewing the code, describe one screen or function you understand, one change you made, and how you checked the result.
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-## AI assistance
+Consulte `package.json` para a lista completa de dependências. Algumas dependências do template podem não ser utilizadas diretamente pela interface; revise os imports antes de removê-las.
 
-Record only the assistance you actually received and the parts you reviewed.
+## Dados de demonstração e publicação
+
+O arquivo `src/data/barberData.ts` contém dados estáticos de endereço, telefone/WhatsApp, preços e depoimentos. Antes de publicar ou usar este projeto com uma empresa real, confirme que cada dado é fictício ou que existe autorização para divulgá-lo. Depoimentos não devem ser apresentados como avaliações reais sem consentimento e comprovação.
+
+## Testes e limitações
+
+- Não há suíte de testes automatizados configurada no momento.
+- Não há lockfile de dependências no repositório; instalações futuras podem resolver versões diferentes dentro das faixas declaradas.
+- Verifique manualmente o fluxo de agendamento em celular e desktop, validação dos campos, links de contato e estados de erro antes de considerar a interface pronta para uso.
+
+## Participação e autoria
+
+Ao apresentar este projeto, descreva somente as partes que você implementou ou revisou e consegue explicar. A existência de componentes no repositório não comprova, por si só, autoria individual de cada parte.

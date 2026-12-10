@@ -1,10 +1,8 @@
 # GG Barbearia
 
-A barbershop interface project built with React and Vite. Review the application and screens before adding claims about specific features.
+A barbershop interface prototype built with React, TypeScript, Vite, and Tailwind CSS.
 
-## Technologies
-
-React, TypeScript, Vite, and Tailwind CSS.
+> **Status: prototype.** Verify the current screens and behavior before describing this as a production booking system.
 
 ## Run locally
 
@@ -15,16 +13,30 @@ npm install
 npm run dev
 ```
 
-The development script starts Vite on port 3000. Build with `npm run build`; preview the build with `npm run preview`.
+The development server uses port 3000. Build with `npm run build`; preview the build with `npm run preview`. Run `npm run lint` for the TypeScript check.
 
-## Screenshots
+## Project structure
 
-Add your own current screenshots under `docs/screenshots/` when available.
+- `src/App.tsx` — application entry component.
+- `src/components/` — page sections, navigation, gallery, and booking interface components.
+- `src/data/barberData.ts` — content and demonstration data.
+- `src/index.css` — global styling.
 
-## What I learned and my contribution
+## Data and publication checks
 
-After reviewing the code, describe one screen or function you understand, one change you made, and how you checked the result.
+Before presenting or deploying the prototype, verify that:
 
-## AI assistance
+- Phone numbers, address, opening hours, prices, testimonials, and booking details are accurate and authorized.
+- Any images and brand assets may be published.
+- Demonstration content is clearly distinguished from real customer or business information.
+- A booking action does not imply that an appointment was confirmed unless a real booking backend exists.
 
-Record only the assistance you actually received and the parts you reviewed.
+Do not add real customer data or private business information to this repository.
+
+## Quality checks
+
+GitHub Actions runs the TypeScript check and production build on pushes and pull requests to `main`. A successful build does not replace manual testing of the booking flow and responsive layouts.
+
+## Learning notes
+
+After reviewing a change, document one component or interaction I can explain, the modification I made, and how I verified it. Describe only contributions I personally made and understand.

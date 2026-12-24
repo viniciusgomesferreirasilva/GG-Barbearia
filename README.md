@@ -1,42 +1,52 @@
 # GG Barbearia
 
-A barbershop interface prototype built with React, TypeScript, Vite, and Tailwind CSS.
+Barbershop interface prototype with booking-flow screens, built with React, TypeScript and Tailwind CSS.
 
-> **Status: prototype.** Verify the current screens and behavior before describing this as a production booking system.
+> **Status: prototype.** The interface demonstrates the booking experience; it is not a production booking system and does not confirm real appointments.
+
+## Stack
+
+- React 19 and TypeScript, built with Vite
+- Tailwind CSS 4
+- Lucide icons and Motion for interface animation
+- GitHub Actions: TypeScript check and production build
 
 ## Run locally
 
-Requires Node.js and npm.
+Requires Node.js and npm. The development server uses port 3000.
 
 ```bash
 npm install
 npm run dev
 ```
 
-The development server uses port 3000. Build with `npm run build`; preview the build with `npm run preview`. Run `npm run lint` for the TypeScript check.
+Other scripts:
+
+```bash
+npm run lint      # TypeScript check
+npm run build     # production build
+npm run preview   # preview the build
+```
 
 ## Project structure
 
 - `src/App.tsx` — application entry component.
-- `src/components/` — page sections, navigation, gallery, and booking interface components.
+- `src/components/` — page sections, navigation, gallery and booking interface components.
 - `src/data/barberData.ts` — content and demonstration data.
 - `src/index.css` — global styling.
 
-## Data and publication checks
+## What this project demonstrates
 
-Before presenting or deploying the prototype, verify that:
+Component-based UI work for a local-business use case: structured page sections, a multi-step booking interface and data-driven content, with CI verifying types and build.
 
-- Phone numbers, address, opening hours, prices, testimonials, and booking details are accurate and authorized.
-- Any images and brand assets may be published.
-- Demonstration content is clearly distinguished from real customer or business information.
-- A booking action does not imply that an appointment was confirmed unless a real booking backend exists.
+## Limitations
 
-Do not add real customer data or private business information to this repository.
+- Demonstration data (prices, hours, testimonials) must be verified and authorized before any real business use.
+- There is no booking backend; no appointment is actually confirmed.
+- A successful build does not replace manual testing of the booking flow and responsive layouts.
 
-## Quality checks
+## Next steps
 
-GitHub Actions runs the TypeScript check and production build on pushes and pull requests to `main`. A successful build does not replace manual testing of the booking flow and responsive layouts.
-
-## Learning notes
-
-After reviewing a change, document one component or interaction I can explain, the modification I made, and how I verified it. Describe only contributions I personally made and understand.
+- Publish a public demo and screenshots.
+- Add tests for the booking flow states.
+- Decide whether to connect a real booking backend or keep it as a UI prototype.
